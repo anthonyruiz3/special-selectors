@@ -1,0 +1,36 @@
+ul {
+    list-style: none;
+}
+
+li {
+    background-color: teal;
+    cursor: pointer;
+}
+
+li:hover {
+    background-color: yellow;
+    font-style: italic;
+}
+
+li:active {
+    background-color: red;
+    font-size: 30px;
+}
+
+li::before {
+    content: "🔥"
+}
+
+li:hover::after {
+    content: " Pick me!";
+    margin-left: 8px;
+    font-weight: bold;
+}
+
+li:active::after {
+    content: "thanks twin";
+}
+
+li::active::before {
+    content: "💔";
+}

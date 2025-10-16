@@ -11,5 +11,17 @@
     font-size: 80px;
 }
 
+
+p:hover::after {
+    content: " now 29$";
+    color: red;
+}
+
+.card::before {
+    content: "SALE";
+    background-color: red;
+    border-radius: 120px
+}
+
 /* Add your CSS styles below this line */
 
